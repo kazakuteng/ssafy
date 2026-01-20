@@ -1,1 +1,4 @@
-git add, commit, push를 배웠다
+git add, commit,push를 배웠다
+
+
+list랑 dict도 배웠어요!
